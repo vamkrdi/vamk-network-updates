@@ -46,6 +46,54 @@
               "location": "Milan, Italy"
             }
           ]
+        },
+        {
+          "date": "2026-08-25",
+          "news": "EARMA announced its next Annual Conference will be held in Vienna, Austria, 24-26 May 2027, under the theme \"Research Management for a Sustainable and Resilient Future.\" Calls for Abstracts, Expert Evaluators and Pre-Conference Workshops are now open, closing 13 September 2026, with early-bird registration opening in December. EARMA is also recruiting Academy trainers, with applications open until 4 October.",
+          "events": [
+            {
+              "title": "Preparing for the Future of AI in Research Management (AI Thematic Group webinar)",
+              "dateLabel": "18 September 2026, 10:00-11:30 CEST",
+              "startDate": "2026-09-18",
+              "mode": "online",
+              "location": ""
+            },
+            {
+              "title": "Science Communication in Horizon Europe: From Proposal to Impact",
+              "dateLabel": "8 October 2026, 09:00-12:00 CEST",
+              "startDate": "2026-10-08",
+              "mode": "online",
+              "location": ""
+            },
+            {
+              "title": "Joining the Dots: The Collaborative Power of Research Management (BESTPRAC Thematic Group event)",
+              "dateLabel": "28-29 October 2026",
+              "startDate": "2026-10-28",
+              "mode": "in-person",
+              "location": "Split, Croatia"
+            },
+            {
+              "title": "From Overwhelmed to in Control: Mastering AI in Research Management (masterclass)",
+              "dateLabel": "4-5 November 2026",
+              "startDate": "2026-11-04",
+              "mode": "hybrid",
+              "location": ""
+            },
+            {
+              "title": "Shaping Research Impact Practice in a Changing Landscape (EARMAimpact Thematic Group event)",
+              "dateLabel": "24-25 November 2026",
+              "startDate": "2026-11-24",
+              "mode": "in-person",
+              "location": "Milan, Italy"
+            },
+            {
+              "title": "EARMA Annual Conference 2027 - Research Management for a Sustainable and Resilient Future",
+              "dateLabel": "24-26 May 2027 (Call for Abstracts closes 13 September 2026)",
+              "startDate": "2027-05-24",
+              "mode": "in-person",
+              "location": "Vienna, Austria"
+            }
+          ]
         }
       ]
     },
@@ -81,6 +129,26 @@
               "location": "Brussels, Belgium"
             }
           ]
+        },
+        {
+          "date": "2026-08-25",
+          "news": "On 1 August, ERRIN published a position paper on the future EU Agenda for Cities, calling for regions and Functional Urban Areas to be recognised as critical drivers of the green and digital transitions. ERRIN also joined the European Commission's Implementation Dialogue on Attracting and Retaining Research Talent in Europe (hosted by Commissioner Zaharieva), and its Blue Economy Working Group finalised a joint network response to EU calls for evidence on the future Ocean & Water R&I Strategy.",
+          "events": [
+            {
+              "title": "Annual I3 Instrument Forum 2026 - registration open",
+              "dateLabel": "1 October 2026",
+              "startDate": "2026-10-01",
+              "mode": "in-person",
+              "location": "Brussels, Belgium"
+            },
+            {
+              "title": "European Week of Regions and Cities 2026",
+              "dateLabel": "12-14 October 2026",
+              "startDate": "2026-10-12",
+              "mode": "in-person",
+              "location": "Brussels, Belgium"
+            }
+          ]
         }
       ]
     },
@@ -92,7 +160,7 @@
       "scans": [
         {
           "date": "2026-07-16",
-          "news": "ESEIA welcomed Vaasa University of Applied Sciences (VAMK) as a new member following recent member-acquisition meetings, expanding the Alliance's presence in the Nordic region. ESEIA also published its 60th newsletter edition and quarterly updates on its EMERGE (Africa green energy transition) and INITIATE Horizon Europe projects.",
+          "news": "ESEIA welcomed Vaasa University of Applied Sciences (VAMK) as a new member following recent member-acquisition meetings, expanding the Alliance's presence in the Nordic region. ESEIA also published quarterly updates on its EMERGE (Africa green energy transition) and INITIATE Horizon Europe projects.",
           "events": [
             {
               "title": "19th ESEIA Lecture Series: Energy System Modelling for Green Africa",
@@ -103,6 +171,33 @@
             },
             {
               "title": "Conference for Sustainable Energy (CSE 2026) - paper deadline extended to 31 July",
+              "dateLabel": "29-31 October 2026",
+              "startDate": "2026-10-29",
+              "mode": "in-person",
+              "location": "Brasov, Romania"
+            },
+            {
+              "title": "7th ESEIA International Conference: Green Energy Solutions",
+              "dateLabel": "23-25 November 2026",
+              "startDate": "2026-11-23",
+              "mode": "in-person",
+              "location": "Lisbon, Portugal"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-25",
+          "news": "ESEIA's 2025 Annual Report highlights the Alliance's continued expansion, welcoming Ulster University (Northern Ireland) and Ss. Cyril and Methodius University in Skopje (North Macedonia) as new members, alongside VAMK's recent accession. A major highlight was securing EU funding worth EUR 2.5 million for the ToFuel sustainable aviation fuels project, coordinated by TU Graz, together with continued work on the EMERGE and INITIATE Horizon Europe projects.",
+          "events": [
+            {
+              "title": "19th ESEIA Lecture Series: Energy System Modelling for Green Africa",
+              "dateLabel": "8 October 2026, 19:00-21:00 CET",
+              "startDate": "2026-10-08",
+              "mode": "online",
+              "location": ""
+            },
+            {
+              "title": "Conference for Sustainable Energy (CSE 2026)",
               "dateLabel": "29-31 October 2026",
               "startDate": "2026-10-29",
               "mode": "in-person",
@@ -144,6 +239,33 @@
               "location": "To be confirmed"
             }
           ]
+        },
+        {
+          "date": "2026-08-25",
+          "news": "In its Q3 newsletter, EURASHE reported a successful 35th Annual Conference in Amsterdam (230 attendees) and, in June, submitted its response to the European Commission's Call for Evidence on the 'Right to Stay' Strategy, arguing that Universities of Applied Sciences are key anchors of regional attractiveness and help counter demographic decline. EURASHE and 16 partner associations also welcomed the European Parliament's CULT Committee draft report proposing EUR 47.39 billion for the next Erasmus+ programme - above the Commission's original EUR 40.8 billion proposal.",
+          "events": [
+            {
+              "title": "Higher Education Transformation Week (showcasing Erasmus+ KA2 project results)",
+              "dateLabel": "October 2026 (exact dates to be confirmed)",
+              "startDate": "2026-10-01",
+              "mode": "in-person",
+              "location": "Brussels, Belgium"
+            },
+            {
+              "title": "Future DRIVE - 14th Entrepreneurship and Innovation Conference (member institution EUAS, promoted via EURASHE Connect)",
+              "dateLabel": "1 October 2026",
+              "startDate": "2026-10-01",
+              "mode": "in-person",
+              "location": "Opiku Conference Centre, Ulemiste City, Tallinn, Estonia"
+            },
+            {
+              "title": "EQAF 2026 - call for contributions open (quality assurance forum)",
+              "dateLabel": "Date to be confirmed",
+              "startDate": "",
+              "mode": "in-person",
+              "location": "To be confirmed"
+            }
+          ]
         }
       ]
     },
@@ -165,6 +287,26 @@
               "location": "Committee of the Regions, Brussels"
             }
           ]
+        },
+        {
+          "date": "2026-08-25",
+          "news": "Worth flagging directly: at EUREGHA's Bilbao Annual General Assembly, members approved six new entrants including Ostrobothnia Wellbeing County (Finland) as a full member, alongside Italy's EGTC GO territorial grouping and several associate/observer members. EUREGHA also published a new position statement on strengthening cross-border healthcare in European border regions, and confirmed its 2026 Annual Conference date.",
+          "events": [
+            {
+              "title": "EUREGHA session at European Week of Regions and Cities 2026: \"Advancing Equitable Mental Health Across Europe\"",
+              "dateLabel": "12-14 October 2026",
+              "startDate": "2026-10-12",
+              "mode": "in-person",
+              "location": "Committee of the Regions, Jacques Delors Building, Brussels"
+            },
+            {
+              "title": "EUREGHA Annual Conference 2026",
+              "dateLabel": "30 November 2026",
+              "startDate": "2026-11-30",
+              "mode": "in-person",
+              "location": "Brussels, Belgium (venue TBC)"
+            }
+          ]
         }
       ]
     },
@@ -178,6 +320,11 @@
           "date": "2026-07-16",
           "news": "EVBB, as lead of the FuTourAlliance project, published a Request for Proposals for external evaluation services. VET4EU2, the joint VET-provider platform that includes EVBB, welcomed former EU Commissioner Ylva Johansson's appointment as chair of the European Commission's Skills High-Level Board. No further upcoming EVBB-organised events are listed on their events page at this scan (Policy Camp 2026 already took place 29 June-3 July).",
           "events": []
+        },
+        {
+          "date": "2026-08-25",
+          "news": "EVBB published a summary of the newly released Erasmus+ Programme Guide 2026, covering Key Action funding priorities and deadlines for both EACEA-managed and National Agency-managed calls, and continues to support members preparing project applications under the FuTourAlliance project. Still no further EVBB-organised events confirmed on their events page since June's Policy Camp.",
+          "events": []
         }
       ]
     },
@@ -190,6 +337,11 @@
         {
           "date": "2026-07-16",
           "news": "EVTA ran a three-day CoVE Design Programme seminar in Granada, developed in response to growing member interest in the Erasmus+ Centres of Vocational Excellence funding line, covering the policy rationale, technical call requirements, and partner-matching for future proposals.",
+          "events": []
+        },
+        {
+          "date": "2026-08-25",
+          "news": "EVTA launched the DIGICARE project, aimed at boosting digital skills for social inclusion, and joined the EIT Deep Tech Talent Initiative as a new partner organisation. EVTA also signed a new cooperation Memorandum of Understanding with fellow VET networks EVBB and EfVET to strengthen joint advocacy. Their events calendar still shows no upcoming events at this scan.",
           "events": []
         }
       ]
