@@ -94,6 +94,20 @@
               "location": "Vienna, Austria"
             }
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "news": "EARMA Conference Vienna 2027 will take place on 24-26 May 2027 under the theme \"Research Management for a Sustainable and Resilient Future\". The calls for abstracts, expert evaluators and pre-conference workshops closed on 13 September 2026, and early-bird registration is scheduled to open in December 2026 (check earma.org/conferences for the current status). Note: earma.org/events blocks automated access, so smaller webinars and thematic-group events may be missing from this scan.",
+          "events": [
+            {
+              "title": "EARMA Annual Conference 2027: Research Management for a Sustainable and Resilient Future",
+              "dateLabel": "24-26 May 2027",
+              "startDate": "2027-05-24",
+              "mode": "in-person",
+              "location": "Vienna, Austria",
+              "url": "https://earma.org/conferences/"
+            }
+          ]
         }
       ]
     },
@@ -147,6 +161,20 @@
               "startDate": "2026-10-12",
               "mode": "in-person",
               "location": "Brussels, Belgium"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "news": "ERRIN opened its annual member survey to shape the network's 2027 agenda and ran Management Board elections for 2026. It also published a call for examples mapping regional support to the defence-related sector, and submitted input to the Commission's call for evidence on the future EIT regulation. Exact publication dates were not shown in the search results, so check errin.eu/news for the dates.",
+          "events": [
+            {
+              "title": "Mobilising territorial defence and security ecosystems",
+              "dateLabel": "Date not confirmed in this scan - check errin.eu/events",
+              "startDate": "",
+              "mode": "in-person",
+              "location": "To be confirmed",
+              "url": "https://errin.eu/events"
             }
           ]
         }
@@ -211,6 +239,11 @@
               "location": "Lisbon, Portugal"
             }
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "news": "No new ESEIA news was found in this scan. The 7th ESEIA International Conference took place in Lisbon on 23-25 November 2026. ESEIA currently lists 22 member organisations (universities, research organisations and businesses).",
+          "events": []
         }
       ]
     },
@@ -273,6 +306,28 @@
               "location": "Unconfirmed - likely Germany, based on related newsletter description"
             }
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "news": "EURASHE's Q3 2026 newsletter announced its next Annual Conference for 12-13 May 2027 in Vilnius, Lithuania, and a study visit for members to its Canadian members in spring 2027. EURASHE is also calling for candidates for the Board for the 2027-2029 mandate (apply by 26 February 2027), and published a report from its 13 October 2026 event on the new Multiannual Financial Framework and local challenges. EURASHE's own events page could not be read directly (it blocks automated access).",
+          "events": [
+            {
+              "title": "EURASHE study visit to Canadian members",
+              "dateLabel": "12-16 April 2027",
+              "startDate": "2027-04-12",
+              "mode": "in-person",
+              "location": "Toronto and Calgary, Canada",
+              "url": "https://www.eurashe.eu/events/"
+            },
+            {
+              "title": "EURASHE 36th Annual Conference",
+              "dateLabel": "12-13 May 2027",
+              "startDate": "2027-05-12",
+              "mode": "in-person",
+              "location": "Vilnius, Lithuania",
+              "url": "https://www.eurashe.eu/eurashe-newsletter/q3-2026/"
+            }
+          ]
         }
       ]
     },
@@ -314,6 +369,11 @@
               "location": "Brussels, Belgium (venue TBC)"
             }
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "news": "No new EUREGHA news was found in this scan. EUREGHA had a stand at the European Week of Regions and Cities on 14 October 2026 in Brussels, and its Annual Conference was scheduled for 30 November 2026.",
+          "events": []
         }
       ]
     },
@@ -331,6 +391,11 @@
         {
           "date": "2026-08-25",
           "news": "EVBB published a summary of the newly released Erasmus+ Programme Guide 2026, covering Key Action funding priorities and deadlines for both EACEA-managed and National Agency-managed calls, and continues to support members preparing project applications under the FuTourAlliance project. Still no further EVBB-organised events confirmed on their events page since June's Policy Camp.",
+          "events": []
+        },
+        {
+          "date": "2026-12-29",
+          "news": "No new EVBB news was found in this scan. The EVBB Annual Conference \"The EU VET Strategy\" was scheduled for 18-21 November 2026 in Paris, positioned as the first major sector event after the Commission's publication of the EU VET Strategy 2026-2030.",
           "events": []
         }
       ]
@@ -350,6 +415,121 @@
           "date": "2026-08-25",
           "news": "EVTA launched the DIGICARE project, aimed at boosting digital skills for social inclusion, and joined the EIT Deep Tech Talent Initiative as a new partner organisation. EVTA also signed a new cooperation Memorandum of Understanding with fellow VET networks EVBB and EfVET to strengthen joint advocacy. Their events calendar still shows no upcoming events at this scan.",
           "events": []
+        },
+        {
+          "date": "2026-12-29",
+          "news": "No new EVTA news was found in this scan. The EVTA Open Conference and General Assembly, \"VET at the Centre of a Renewed Europe\", was listed for 11-13 November 2026 in Barcelona.",
+          "events": []
+        }
+      ]
+    },
+    {
+      "id": "crowdhelix",
+      "name": "Crowdhelix",
+      "full": "Research and innovation collaboration platform (matchmaking and training events)",
+      "url": "https://crowdhelix.com/events",
+      "scans": [
+        {
+          "date": "2026-12-29",
+          "news": "Only the Crowdhelix events page was reviewed in this scan, so there is no news summary. Crowdhelix runs 50+ matchmaking and training events a year, and every event listed below is marked members-only. Registration status (open, opening soon or sold out) could not be confirmed from the page, so check each event link.",
+          "events": [
+            {
+              "title": "AI Agents in Research Management: From Pilots to Production",
+              "dateLabel": "14 January 2027, 11:00 CET · Training event, members only",
+              "startDate": "2027-01-14",
+              "mode": "online",
+              "location": "",
+              "url": "https://events.crowdhelix.com/en/Crowdhelix/AIAgentsinResearchManagementFromPilotstoProduction/"
+            },
+            {
+              "title": "Co-Designing the Future: Engineering Technologies for a Resilient and Human-Centric Society",
+              "dateLabel": "20-21 January 2027 · Matchmaking event, members only (Horizon Europe 2027 calls in Health, Clean Industrial Deal, CL3 and CL4)",
+              "startDate": "2027-01-20",
+              "mode": "in-person",
+              "location": "Czech Republic",
+              "url": "https://events.crowdhelix.com/en/Crowdhelix/MatchmakingCo-DesigningtheFuture/"
+            },
+            {
+              "title": "The Clean Industrial Deal: How to Position Your Project for Horizon Europe Horizontal Funding",
+              "dateLabel": "28 January 2027, 11:00 CET · Training event, members only",
+              "startDate": "2027-01-28",
+              "mode": "online",
+              "location": "",
+              "url": "https://events.crowdhelix.com/en/Crowdhelix/TheCleanIndustrialDealHowtoPositionYourProjectforH/"
+            },
+            {
+              "title": "Closing Europe's Hidden Hunger Gap",
+              "dateLabel": "28 January 2027, 15:00 CET · Training event, members only",
+              "startDate": "2027-01-28",
+              "mode": "online",
+              "location": "",
+              "url": "https://crowdhelix.com/events"
+            },
+            {
+              "title": "Culture, Creativity & Inclusive Society Matchmaking Event",
+              "dateLabel": "24-25 February 2027 · Matchmaking event, members only",
+              "startDate": "2027-02-24",
+              "mode": "in-person",
+              "location": "Izmir, Turkiye (Dokuz Eylul University)",
+              "url": "https://events.crowdhelix.com/en/Crowdhelix/CultureCreativityInclusiveSocietyMatchmakingEvent-/"
+            },
+            {
+              "title": "Write for the Evaluators: How to Score 15/15 in 2027",
+              "dateLabel": "11 March 2027, 11:00 CET · Training event, members only",
+              "startDate": "2027-03-11",
+              "mode": "online",
+              "location": "",
+              "url": "https://crowdhelix.com/events"
+            },
+            {
+              "title": "Cracking the ERC in 2027: Your Roadmap to the Advanced and ERC Plus Grants",
+              "dateLabel": "18 March 2027, 11:00 CET · Training event, members only",
+              "startDate": "2027-03-18",
+              "mode": "online",
+              "location": "",
+              "url": "https://crowdhelix.com/events"
+            },
+            {
+              "title": "How to Prepare a Competitive MSCA PF Proposal",
+              "dateLabel": "25 March 2027, 11:00 CET · Training event, members only",
+              "startDate": "2027-03-25",
+              "mode": "online",
+              "location": "",
+              "url": "https://crowdhelix.com/events"
+            },
+            {
+              "title": "From Rejection to Resubmission: How to Turn Evaluator Feedback into a Winning Revised Proposal",
+              "dateLabel": "8 April 2027, 11:00 CEST · Training event, members only",
+              "startDate": "2027-04-08",
+              "mode": "online",
+              "location": "",
+              "url": "https://crowdhelix.com/events"
+            },
+            {
+              "title": "Navigating EU Defence and Dual-Use Funding",
+              "dateLabel": "22 April 2027, 11:00 CEST · Training event, members only",
+              "startDate": "2027-04-22",
+              "mode": "online",
+              "location": "",
+              "url": "https://crowdhelix.com/events"
+            },
+            {
+              "title": "The Research Office in 2027: AI, Compliance and the Future of Pre-Award Management",
+              "dateLabel": "11 May 2027, 11:00 CEST · Training event, members only",
+              "startDate": "2027-05-11",
+              "mode": "online",
+              "location": "",
+              "url": "https://events.crowdhelix.com/en/Crowdhelix/TheResearchOfficein2027AIComplianceandtheFutureofP/"
+            },
+            {
+              "title": "Civil Security for Society Matchmaking Event (co-hosted with Leitat)",
+              "dateLabel": "19-20 May 2027 · Matchmaking event, members only (Horizon Europe Cluster 3 calls 2027)",
+              "startDate": "2027-05-19",
+              "mode": "in-person",
+              "location": "DFactory Barcelona, Spain",
+              "url": "https://crowdhelix.com/events"
+            }
+          ]
         }
       ]
     }
