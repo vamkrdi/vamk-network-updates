@@ -97,11 +97,35 @@
         },
         {
           "date": "2026-12-29",
-          "news": "EARMA Conference Vienna 2027 will take place on 24-26 May 2027 under the theme \"Research Management for a Sustainable and Resilient Future\". The calls for abstracts, expert evaluators and pre-conference workshops closed on 13 September 2026, and early-bird registration is scheduled to open in December 2026 (check earma.org/conferences for the current status). Note: earma.org/events blocks automated access, so smaller webinars and thematic-group events may be missing from this scan.",
+          "news": "EARMA published the programme for EARMA Conference Vienna 2027 (24-26 May 2027), themed \"Research Management for a Sustainable and Resilient Future\": 457 abstracts were submitted and 214 selected across five presentation formats. Registration is open, with early-bird rates until 22 February 2027 (members EUR 820, non-members EUR 1,150; the member rate needs an active 2027 EARMA membership). Three further events dated 2027 are listed on EARMA's events page (below); more are likely to be added closer to the dates.",
           "events": [
             {
-              "title": "EARMA Annual Conference 2027: Research Management for a Sustainable and Resilient Future",
-              "dateLabel": "24-26 May 2027",
+              "title": "Beyond the Repository: Connecting Research Visibility and Institutional Intelligence in Sweden and Austria",
+              "dateLabel": "19 January 2027, 11:00-11:50 CET (free; registration closes 18 January)",
+              "startDate": "2027-01-19",
+              "mode": "online",
+              "location": "",
+              "url": "https://earma.org/event/beyond-the-repository-connecting-research-visibility-and-institutional-intelligence-in-sweden-and-austria/"
+            },
+            {
+              "title": "2nd EUI Event: Facilitating the R&I Dimension of European University Alliances",
+              "dateLabel": "20 January 2027, 09:00-17:30 CET (registration closed)",
+              "startDate": "2027-01-20",
+              "mode": "in-person",
+              "location": "Faculty of Arts, Masaryk University, Brno, Czechia",
+              "url": "https://earma.org/event/2nd-european-unfacilitating-the-ri-dimension-of-european-university-alliances/"
+            },
+            {
+              "title": "Celebrating Excellence, Supporting Growth: Exploring EARMA Grants & Awards",
+              "dateLabel": "25 January 2027, 13:00-14:00 CET (free; registration closes 24 January)",
+              "startDate": "2027-01-25",
+              "mode": "online",
+              "location": "",
+              "url": "https://earma.org/event/celebrating-excellence-supporting-growth-exploring-earma-grants-awards/"
+            },
+            {
+              "title": "EARMA Conference Vienna 2027: Research Management for a Sustainable and Resilient Future",
+              "dateLabel": "24-26 May 2027 (early-bird registration until 22 February)",
               "startDate": "2027-05-24",
               "mode": "in-person",
               "location": "Vienna, Austria",
@@ -166,17 +190,8 @@
         },
         {
           "date": "2026-12-29",
-          "news": "ERRIN opened its annual member survey to shape the network's 2027 agenda and ran Management Board elections for 2026. It also published a call for examples mapping regional support to the defence-related sector, and submitted input to the Commission's call for evidence on the future EIT regulation. Exact publication dates were not shown in the search results, so check errin.eu/news for the dates.",
-          "events": [
-            {
-              "title": "Mobilising territorial defence and security ecosystems",
-              "dateLabel": "Date not confirmed in this scan - check errin.eu/events",
-              "startDate": "",
-              "mode": "in-person",
-              "location": "To be confirmed",
-              "url": "https://errin.eu/events"
-            }
-          ]
+          "news": "No confirmed 2027 events were found for ERRIN in this scan: the ERRIN events pages that could be read were out of date. One event page, \"Connected regional innovation ecosystems - key for Europe's competitiveness\" (a high-level roundtable with Members of the European Parliament, 28 January, 15:00-17:00, in person at ERRIN's premises), does not state the year, so check errin.eu/events before relying on it. Earlier items from the autumn: the annual member survey to shape ERRIN's 2027 agenda, Management Board elections for 2026, and ERRIN's input to the call for evidence on the future EIT regulation.",
+          "events": []
         }
       ]
     },
@@ -242,8 +257,41 @@
         },
         {
           "date": "2026-12-29",
-          "news": "No new ESEIA news was found in this scan. The 7th ESEIA International Conference took place in Lisbon on 23-25 November 2026. ESEIA currently lists 22 member organisations (universities, research organisations and businesses).",
-          "events": []
+          "news": "ESEIA announced its 2027 Lecture Series (four online lectures, listed below) and published highlights from the 7th ESEIA International Conference in Lisbon (23-25 November 2026), as well as a report on the final INITIATE R&I Lab in Lisbon. Registration is open for the 21st lecture; it is \"coming soon\" for the others.",
+          "events": [
+            {
+              "title": "21st ESEIA Lecture: Integrated Grid Systems of the Future - Challenges and Solutions (with EUREC and ETIP PV)",
+              "dateLabel": "11 March 2027, 13:00-15:00 CET (registration open)",
+              "startDate": "2027-03-11",
+              "mode": "online",
+              "location": "",
+              "url": "https://www.cognitoforms.com/eseia1/ESEIALectureSeries21stLecture"
+            },
+            {
+              "title": "22nd ESEIA Lecture: Bridging the European R&I Gap - Widening from Horizon Europe to FP10 (with the INITIATE project)",
+              "dateLabel": "16 June 2027, 19:00-21:00 CEST (registration coming soon)",
+              "startDate": "2027-06-16",
+              "mode": "online",
+              "location": "",
+              "url": "https://eseia.eu/news/eseia-announces-the-2027-lecture-series/"
+            },
+            {
+              "title": "23rd ESEIA Lecture: Sustainable Building Solutions for Climate-Resilient Cities (with AEE Intec)",
+              "dateLabel": "7 October 2027, 19:00-21:00 CEST (online, to be confirmed)",
+              "startDate": "2027-10-07",
+              "mode": "online",
+              "location": "",
+              "url": "https://eseia.eu/news/eseia-announces-the-2027-lecture-series/"
+            },
+            {
+              "title": "24th ESEIA Lecture: Advanced Materials for Sustainable Energy Production (with IAM-I)",
+              "dateLabel": "2 December 2027, 19:00-21:00 CET (online, to be confirmed)",
+              "startDate": "2027-12-02",
+              "mode": "online",
+              "location": "",
+              "url": "https://eseia.eu/news/eseia-announces-the-2027-lecture-series/"
+            }
+          ]
         }
       ]
     },
@@ -309,23 +357,55 @@
         },
         {
           "date": "2026-12-29",
-          "news": "EURASHE's Q3 2026 newsletter announced its next Annual Conference for 12-13 May 2027 in Vilnius, Lithuania, and a study visit for members to its Canadian members in spring 2027. EURASHE is also calling for candidates for the Board for the 2027-2029 mandate (apply by 26 February 2027), and published a report from its 13 October 2026 event on the new Multiannual Financial Framework and local challenges. EURASHE's own events page could not be read directly (it blocks automated access).",
+          "news": "EURASHE's 36th Annual Conference, \"Applied Sciences in a Changing World\" (theme: \"Transforming Education, Research and Innovation in the Era of AI\"), will take place in Vilnius on 12-13 May 2027 with a pre-conference programme on 11 May. Registration is open from 18 January to 25 April 2027, with early-bird fees until 28 February. EURASHE is also calling for Board candidates for the 2027-2029 mandate (apply by 26 February 2027) and is an associated partner in the European University Association's Erasmus+-funded European University Leadership Academy, whose two-year pilot starts at the end of 2026.",
           "events": [
             {
-              "title": "EURASHE study visit to Canadian members",
-              "dateLabel": "12-16 April 2027",
-              "startDate": "2027-04-12",
-              "mode": "in-person",
-              "location": "Toronto and Calgary, Canada",
-              "url": "https://www.eurashe.eu/events/"
+              "title": "Skills for Horizon Europe projects (1/3): Designing a project proposal - members only",
+              "dateLabel": "15 January 2027, 11:00-12:00 CET",
+              "startDate": "2027-01-15",
+              "mode": "online",
+              "location": "",
+              "url": "https://www.eurashe.eu/events/skills-horizon-series/"
             },
             {
-              "title": "EURASHE 36th Annual Conference",
-              "dateLabel": "12-13 May 2027",
+              "title": "Building a playbook for student-centred learning in the European Higher Education Area (webinar, open to all)",
+              "dateLabel": "28 January 2027, 13:00-14:00 (time zone not stated; free, registration open until the start)",
+              "startDate": "2027-01-28",
+              "mode": "online",
+              "location": "",
+              "url": "https://www.eurashe.eu/events/playbook-student-centred-learning/"
+            },
+            {
+              "title": "Skills for Horizon Europe projects (2/3): Drafting a project proposal - members only",
+              "dateLabel": "12 February 2027, 11:00-12:00 CET",
+              "startDate": "2027-02-12",
+              "mode": "online",
+              "location": "",
+              "url": "https://www.eurashe.eu/events/skills-horizon-series/"
+            },
+            {
+              "title": "Skills for Horizon Europe projects (3/3): Managing an EU-funded project - members only",
+              "dateLabel": "12 March 2027, 11:00-12:00 CET",
+              "startDate": "2027-03-12",
+              "mode": "online",
+              "location": "",
+              "url": "https://www.eurashe.eu/events/skills-horizon-series/"
+            },
+            {
+              "title": "Peer Learning Activity on Micro-credentials",
+              "dateLabel": "1-2 April 2027 (further information coming soon)",
+              "startDate": "2027-04-01",
+              "mode": "in-person",
+              "location": "Zagreb, Croatia",
+              "url": "https://www.eurashe.eu/events/pla-microcredentials/"
+            },
+            {
+              "title": "EURASHE 36th Annual Conference: Applied Sciences in a Changing World",
+              "dateLabel": "12-13 May 2027 (pre-conference programme 11 May; registration 18 January-25 April)",
               "startDate": "2027-05-12",
               "mode": "in-person",
-              "location": "Vilnius, Lithuania",
-              "url": "https://www.eurashe.eu/eurashe-newsletter/q3-2026/"
+              "location": "VIKO Civil Engineer campus, Antakalnio g. 54, Vilnius, Lithuania",
+              "url": "https://www.eurashe.eu/events/annual-conference-2027/"
             }
           ]
         }
@@ -372,8 +452,17 @@
         },
         {
           "date": "2026-12-29",
-          "news": "No new EUREGHA news was found in this scan. EUREGHA had a stand at the European Week of Regions and Cities on 14 October 2026 in Brussels, and its Annual Conference was scheduled for 30 November 2026.",
-          "events": []
+          "news": "Recent EUREGHA items (dates taken from the article addresses): highlights of the EUREGHA Annual Conference 2026, \"Safe Hearts, Strong Regions\" (2 December); an interview with Ostrobothnia, which joined EUREGHA as a new member (18 December); the working groups' autumn recap on cancer, digital transformation and cross-border healthcare (18 December); EUREGHA at the 2026 European Public Health Conference in Bilbao (18 December); EUREGHA joining the MIRaCLE project to strengthen regional and local capacity for EU Missions (10 December); and a Committee of the Regions Interregional Group session on cross-sectoral approaches to youth mental health (2 December).",
+          "events": [
+            {
+              "title": "8th European Value-Based Procurement Conference: The Value Revolution - Transforming Healthcare Through Procurement (organised by the VBP Community of Practice; EUREGHA is a supporting organisation)",
+              "dateLabel": "27 January 2027 (registration open; early-bird fees ended 18 December)",
+              "startDate": "2027-01-27",
+              "mode": "in-person",
+              "location": "MIX Brussels, Boulevard du Souverain 25, 1170 Brussels, Belgium",
+              "url": "https://www.vbpcommunity.eu"
+            }
+          ]
         }
       ]
     },
@@ -395,7 +484,7 @@
         },
         {
           "date": "2026-12-29",
-          "news": "No new EVBB news was found in this scan. The EVBB Annual Conference \"The EU VET Strategy\" was scheduled for 18-21 November 2026 in Paris, positioned as the first major sector event after the Commission's publication of the EU VET Strategy 2026-2030.",
+          "news": "No 2027 events are listed on EVBB's website yet. Recent items on the site include the Commission's publication of the new European VET Strategy (5 November 2026), the EU Sustainable Tourism Strategy (adopted 4 November 2026), the EVBB Activity Report 2025 and the third edition of VET Mag. The EVBB Annual Conference 2026 was scheduled in Paris in November 2026 (18-20 November per EVBB's site; the registration platform gives 18-21 November).",
           "events": []
         }
       ]
@@ -418,7 +507,7 @@
         },
         {
           "date": "2026-12-29",
-          "news": "No new EVTA news was found in this scan. The EVTA Open Conference and General Assembly, \"VET at the Centre of a Renewed Europe\", was listed for 11-13 November 2026 in Barcelona.",
+          "news": "No 2027 events or new news items were found on EVTA's website in this scan (its homepage only shows the EVTA-NExT 2026 annual work programme). EVTA's Open Conference and General Assembly, \"VET at the Centre of a Renewed Europe\", was listed for 11-13 November 2026 in Barcelona.",
           "events": []
         }
       ]
@@ -431,11 +520,11 @@
       "scans": [
         {
           "date": "2026-12-29",
-          "news": "Only the Crowdhelix events page was reviewed in this scan, so there is no news summary. Crowdhelix runs 50+ matchmaking and training events a year, and every event listed below is marked members-only. Registration status (open, opening soon or sold out) could not be confirmed from the page, so check each event link.",
+          "news": "Only the Crowdhelix events page was reviewed in this scan, so there is no news summary. Crowdhelix runs 50+ matchmaking and training events a year. All 12 events listed below are marked \"Members Only\" and currently show as \"Sold Out\" on the events page. Times are not listed for the matchmaking events.",
           "events": [
             {
               "title": "AI Agents in Research Management: From Pilots to Production",
-              "dateLabel": "14 January 2027, 11:00 CET · Training event, members only",
+              "dateLabel": "14 January 2027, 11:00 CET · Training event, members only · sold out",
               "startDate": "2027-01-14",
               "mode": "online",
               "location": "",
@@ -443,7 +532,7 @@
             },
             {
               "title": "Co-Designing the Future: Engineering Technologies for a Resilient and Human-Centric Society",
-              "dateLabel": "20-21 January 2027 · Matchmaking event, members only (Horizon Europe 2027 calls in Health, Clean Industrial Deal, CL3 and CL4)",
+              "dateLabel": "20-21 January 2027 · Matchmaking event, members only (Horizon Europe 2027 calls in Health, Clean Industrial Deal, CL3 and CL4) · sold out",
               "startDate": "2027-01-20",
               "mode": "in-person",
               "location": "Czech Republic",
@@ -451,7 +540,7 @@
             },
             {
               "title": "The Clean Industrial Deal: How to Position Your Project for Horizon Europe Horizontal Funding",
-              "dateLabel": "28 January 2027, 11:00 CET · Training event, members only",
+              "dateLabel": "28 January 2027, 11:00 CET · Training event, members only · sold out",
               "startDate": "2027-01-28",
               "mode": "online",
               "location": "",
@@ -459,7 +548,7 @@
             },
             {
               "title": "Closing Europe's Hidden Hunger Gap",
-              "dateLabel": "28 January 2027, 15:00 CET · Training event, members only",
+              "dateLabel": "28 January 2027, 15:00 CET · Training event, members only · sold out",
               "startDate": "2027-01-28",
               "mode": "online",
               "location": "",
@@ -467,7 +556,7 @@
             },
             {
               "title": "Culture, Creativity & Inclusive Society Matchmaking Event",
-              "dateLabel": "24-25 February 2027 · Matchmaking event, members only",
+              "dateLabel": "24-25 February 2027 · Matchmaking event, members only · sold out",
               "startDate": "2027-02-24",
               "mode": "in-person",
               "location": "Izmir, Turkiye (Dokuz Eylul University)",
@@ -475,7 +564,7 @@
             },
             {
               "title": "Write for the Evaluators: How to Score 15/15 in 2027",
-              "dateLabel": "11 March 2027, 11:00 CET · Training event, members only",
+              "dateLabel": "11 March 2027, 11:00 CET · Training event, members only · sold out",
               "startDate": "2027-03-11",
               "mode": "online",
               "location": "",
@@ -483,7 +572,7 @@
             },
             {
               "title": "Cracking the ERC in 2027: Your Roadmap to the Advanced and ERC Plus Grants",
-              "dateLabel": "18 March 2027, 11:00 CET · Training event, members only",
+              "dateLabel": "18 March 2027, 11:00 CET · Training event, members only · sold out",
               "startDate": "2027-03-18",
               "mode": "online",
               "location": "",
@@ -491,7 +580,7 @@
             },
             {
               "title": "How to Prepare a Competitive MSCA PF Proposal",
-              "dateLabel": "25 March 2027, 11:00 CET · Training event, members only",
+              "dateLabel": "25 March 2027, 11:00 CET · Training event, members only · sold out",
               "startDate": "2027-03-25",
               "mode": "online",
               "location": "",
@@ -499,7 +588,7 @@
             },
             {
               "title": "From Rejection to Resubmission: How to Turn Evaluator Feedback into a Winning Revised Proposal",
-              "dateLabel": "8 April 2027, 11:00 CEST · Training event, members only",
+              "dateLabel": "8 April 2027, 11:00 CEST · Training event, members only · sold out",
               "startDate": "2027-04-08",
               "mode": "online",
               "location": "",
@@ -507,7 +596,7 @@
             },
             {
               "title": "Navigating EU Defence and Dual-Use Funding",
-              "dateLabel": "22 April 2027, 11:00 CEST · Training event, members only",
+              "dateLabel": "22 April 2027, 11:00 CEST · Training event, members only · sold out",
               "startDate": "2027-04-22",
               "mode": "online",
               "location": "",
@@ -515,7 +604,7 @@
             },
             {
               "title": "The Research Office in 2027: AI, Compliance and the Future of Pre-Award Management",
-              "dateLabel": "11 May 2027, 11:00 CEST · Training event, members only",
+              "dateLabel": "11 May 2027, 11:00 CEST · Training event, members only · sold out",
               "startDate": "2027-05-11",
               "mode": "online",
               "location": "",
@@ -523,7 +612,7 @@
             },
             {
               "title": "Civil Security for Society Matchmaking Event (co-hosted with Leitat)",
-              "dateLabel": "19-20 May 2027 · Matchmaking event, members only (Horizon Europe Cluster 3 calls 2027)",
+              "dateLabel": "19-20 May 2027 · Matchmaking event, members only (Horizon Europe Cluster 3 calls 2027) · sold out",
               "startDate": "2027-05-19",
               "mode": "in-person",
               "location": "DFactory Barcelona, Spain",
